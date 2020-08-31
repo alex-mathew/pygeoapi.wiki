@@ -24,7 +24,7 @@ Abstract
 * Robust plugin framework makes it flexible to build custom data connections, formats, and processes
 * Can support any Python web framework (included are Flask [default], Starlette)
 
-**OGC API - Features** provides **API building blocks to create, modify and query features on the Web**. It is comprised of multiple parts, each of them is a separate standard. 
+**OGC API - Features** provides **API building blocks to create, modify and query features on the Web**. It is comprised of multiple parts, each of them is a separate standard. This project aims to implement an extension of OGC API - Features in pygeoapi.
 
 Motivation: 
 --------------------------------
