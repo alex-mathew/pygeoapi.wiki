@@ -24,10 +24,6 @@ Abstract
 * Robust plugin framework makes it flexible to build custom data connections, formats, and processes
 * Can support any Python web framework (included are Flask [default], Starlette)
 
-<p align="center">
-<img src="https://docs.pygeoapi.io/en/stable/_images/how-pygeoapi-works.png" height=30% width=30%>
-</p>
-
 **OGC API - Features** provides **API building blocks to create, modify and query features on the Web**. It is comprised of multiple parts, each of them is a separate standard. 
 
 Motivation: 
@@ -46,6 +42,9 @@ The project focuses on **Implementing support for Simple Transactions in pygeoap
    [`SpatioTemporal Asset Catalog`](https://stacspec.org): Implementing
 
 
+From users perspective:<be>
+<img src="https://docs.google.com/drawings/d/e/2PACX-1vTzCV5I5Mzjkyfxmnbd06NOLnYPNa70GGsbADCyWZxA6tD9Ckb0wDvHyNwyxp7AhF5b1n9LUK_tEDbe/pub?w=480&amp;h=360">
+
 ### Updates in pygeoapi during GSoC 2020:
 
 Implemented `Part 4 : Simple Transactions` of `OGC API - Features`. This includes:
@@ -63,6 +62,8 @@ Updates an existing feature item in a collection
 * **DELETE:**
 Deletes an existing feature item from a collection
 
+From users perspective:<be>
+<img src="https://docs.google.com/drawings/d/e/2PACX-1vRBNYeJlLA_4BrfNAbbf0k68PgGQpUDx-wnVB9SQAN1W9OtE77B3LRTp-OCSbZqHb73qKyHmFJ0shlu/pub?w=480&amp;h=360">
 
 ### Future Opportunities: 
 
@@ -80,10 +81,10 @@ A tutorial on how to perform transactions query the endpoint. [Example](https://
 ### Link to Project's OSGeo Wiki-page
 #### [Wiki-Page Link](https://wiki.osgeo.org/wiki/GSoC_2020_Data_transaction_implementation_on_pygeoapi)
 ### Pull Requests:
-#### [OpenAPI doc proposal and generation from pygeoapi config file]()
-#### [Addition of transaction endpoints in Flask and Starlette, Addition of transactional support in Core API, Implementation of transactions in GeoJSON and CSV providers]()
-#### [Implementation of transactions in Postgres and SQLite providers]()
+#### [OpenAPI doc proposal and generation from pygeoapi config file](https://github.com/geopython/pygeoapi/pull/483)
+#### [Addition of transaction endpoints in Flask and Starlette, Addition of transactional support in Core API, Implementation of transactions in GeoJSON and CSV providers](https://github.com/geopython/pygeoapi/pull/518)
+#### [Implementation of transactions in Postgres and SQLite providers](https://github.com/geopython/pygeoapi/pull/524)
 
 ### Other Important Links:
 
-#### [GitHub Wiki page]()
+#### [GitHub Wiki page](https://github.com/alex-mathew/pygeoapi/wiki/GSoC-2020-Data-Transaction-implementation-on-pygeoapi/_edit)
