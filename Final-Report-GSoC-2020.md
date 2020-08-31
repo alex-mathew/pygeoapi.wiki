@@ -30,6 +30,7 @@ The project focuses on **Implementing support for Simple Transactions in pygeoap
 
 ### pygeoapi before GSoC 2020:
 
+Supported Standards:
 
    [`OGC API - Features`](https://www.ogc.org/standards/ogcapi-features): Reference Implementation - `Part 1 : Core`, `Part 2 : CRS by Reference`
 
