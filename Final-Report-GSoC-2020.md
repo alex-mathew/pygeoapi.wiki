@@ -65,12 +65,28 @@ Deletes an existing feature item from a collection
 From users perspective:<be>
 <img src="https://docs.google.com/drawings/d/e/2PACX-1vRBNYeJlLA_4BrfNAbbf0k68PgGQpUDx-wnVB9SQAN1W9OtE77B3LRTp-OCSbZqHb73qKyHmFJ0shlu/pub?w=480&amp;h=360">
 
-### Future Opportunities: 
+### Summary of Work done
+* Created a sample openapi specification doc in accordance with Simple Transactions Proposal
+* Generated the proposed openapi doc from pygeoapi config
+* Defined REST endpoints for simple transactions (POST, PUT, PATCH, DELETE) in Flask and Starlette
+* Updated pygeoapi core API to handle feature transactions
+* Implemented simple transactions in schemaless data providers - GeoJSON, CSV
+* Implemented simple transactions in schemaful data providers - PostgreSQL, SQLite
 
+### What is left to implement:
+There is a bug left unfixed in transaction implementation for the SQLite provider. The geometry from POST payload is not getting loaded into SQLite table.
+
+### Future Opportunities: 
 Currently, transactions have been implemented in 4 of the data providers which come out of the box with pygeoapi - GeoJSON, CSV, Postgres, SQLite. This can be extended to other data providers like Elasticsearch.
 
 ### Working and Example: 
-A tutorial on how to perform transactions query the endpoint. [Example](https://github.com/AdityaChondke/MapMint4ME/wiki/Example-of-AR-support-on-MapMint4ME)
+Here are some sample queries for data transactions on test data available in pygeoapi:
+<be>
+<img src="https://user-images.githubusercontent.com/35272003/91095878-aeb94f00-e67a-11ea-83ff-414c89bcd864.png">
+<img src="https://user-images.githubusercontent.com/35272003/91095887-b24cd600-e67a-11ea-9d4d-f18ee480a59b.png" >
+<img src="https://user-images.githubusercontent.com/35272003/91095897-b678f380-e67a-11ea-9323-f9bc99dea886.png" >
+<img src="https://user-images.githubusercontent.com/35272003/91095903-ba0c7a80-e67a-11ea-9336-988d5ec5cb6f.png" >
+
 
 ### Link to Repository:
 #### [pygeoapi](https://github.com/alex-mathew/pygeoapi)
