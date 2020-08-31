@@ -87,4 +87,4 @@ A tutorial on how to perform transactions query the endpoint. [Example](https://
 
 ### Other Important Links:
 
-#### [GitHub Wiki page](https://github.com/alex-mathew/pygeoapi/wiki/GSoC-2020-Data-Transaction-implementation-on-pygeoapi/_edit)
+#### [GitHub Wiki page](https://github.com/alex-mathew/pygeoapi/wiki/Final-Report-GSoC-2020)
