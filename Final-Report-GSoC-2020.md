@@ -12,9 +12,7 @@
 * Organization - [OSGeo](http://www.osgeo.org/)
 * Developer Community - [pygeoapi](http://pygeoapi.io/)
 
-Abstract
---------------------------------
---------------------------------
+### Abstract
 **pygeoapi** is a python server implementation of **OGC RESTful API standards**. The main features of pygeoapi that makes it an attractive choice for implementation of OGC web services include:
 * Certified OGC Compliant and Reference Implementation for **OGC API - Features** and additionally implements **OGC API - Processes** and **SpatioTemporal Asset Library**
 * Availability of data provider plugins for CSV/GeoJSON, GDAL/OGR, Elasticsearch, PostgreSQL/PostGIS, SQLite/GPKG out of the box 
@@ -26,9 +24,7 @@ Abstract
 
 **OGC API - Features** provides **API building blocks to create, modify and query features on the Web**. It is comprised of multiple parts, each of them is a separate standard. This project aims to implement an extension of OGC API - Features in pygeoapi.
 
-Motivation: 
---------------------------------
---------------------------------
+### Motivation: 
 The project focuses on **Implementing support for Simple Transactions in pygeoapi**. Simple Transactions means transactions on a single data item (feature). This makes pygeoapi  **a complete CRUD (Create-Read-Update-Delete) solution for features in the web**.
 
 
@@ -73,19 +69,19 @@ From users perspective:<be>
 * Implemented simple transactions in schemaless data providers - GeoJSON, CSV
 * Implemented simple transactions in schemaful data providers - PostgreSQL, SQLite
 
-### What is left to implement:
-There is a bug left unfixed in transaction implementation for the SQLite provider. The geometry from POST payload is not getting loaded into SQLite table.
-
-### Future Opportunities: 
-Currently, transactions have been implemented in 4 of the data providers which come out of the box with pygeoapi - GeoJSON, CSV, Postgres, SQLite. This can be extended to other data providers like Elasticsearch.
-
-### Working and Example: 
+### Sample Requests: 
 Here are some sample queries for data transactions on test data available in pygeoapi:
 <br>
 <img src="https://user-images.githubusercontent.com/35272003/91095878-aeb94f00-e67a-11ea-83ff-414c89bcd864.png">
 <img src="https://user-images.githubusercontent.com/35272003/91095887-b24cd600-e67a-11ea-9d4d-f18ee480a59b.png" >
 <img src="https://user-images.githubusercontent.com/35272003/91095897-b678f380-e67a-11ea-9323-f9bc99dea886.png" >
 <img src="https://user-images.githubusercontent.com/35272003/91095903-ba0c7a80-e67a-11ea-9336-988d5ec5cb6f.png" >
+
+### What is left to implement:
+There is a bug left unfixed in transaction implementation for the SQLite provider. The geometry from POST payload is not getting loaded into SQLite table.
+
+### Future Opportunities: 
+Currently, transactions have been implemented in 4 of the data providers which come out of the box with pygeoapi - GeoJSON, CSV, Postgres, SQLite. This can be extended to other data providers like Elasticsearch.
 
 
 ### Link to Repository:
