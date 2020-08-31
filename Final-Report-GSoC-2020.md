@@ -81,7 +81,7 @@ Currently, transactions have been implemented in 4 of the data providers which c
 
 ### Working and Example: 
 Here are some sample queries for data transactions on test data available in pygeoapi:
-<be>
+<br>
 <img src="https://user-images.githubusercontent.com/35272003/91095878-aeb94f00-e67a-11ea-83ff-414c89bcd864.png">
 <img src="https://user-images.githubusercontent.com/35272003/91095887-b24cd600-e67a-11ea-9d4d-f18ee480a59b.png" >
 <img src="https://user-images.githubusercontent.com/35272003/91095897-b678f380-e67a-11ea-9323-f9bc99dea886.png" >
@@ -90,9 +90,9 @@ Here are some sample queries for data transactions on test data available in pyg
 
 ### Link to Repository:
 #### [pygeoapi](https://github.com/alex-mathew/pygeoapi)
-### User documentation for transactions
+### User documentation for transactions extension
 #### [Enabling transactions for a data provider](https://pygeoapi-data-transaction.readthedocs.io/en/data-transaction-gsoc-3/configuration.html#data-transactions)
-#### [Sample requests for data transactions](https://pygeoapi-data-transaction.readthedocs.io/en/data-transaction-gsoc-3/data-transactions.html)
+#### [Simple Data Transactions](https://pygeoapi-data-transaction.readthedocs.io/en/data-transaction-gsoc-3/data-transactions.html)
 ####
 ### Link to Project's OSGeo Wiki-page
 #### [Wiki-Page Link](https://wiki.osgeo.org/wiki/GSoC_2020_Data_transaction_implementation_on_pygeoapi)
