@@ -38,7 +38,7 @@ The project focuses on **Implementing support for Simple Transactions in pygeoap
    [`SpatioTemporal Asset Catalog`](https://stacspec.org): Implementing
 
 
-From users perspective:<be>
+From userr perspective:<br>
 <img src="https://docs.google.com/drawings/d/e/2PACX-1vTzCV5I5Mzjkyfxmnbd06NOLnYPNa70GGsbADCyWZxA6tD9Ckb0wDvHyNwyxp7AhF5b1n9LUK_tEDbe/pub?w=480&amp;h=360">
 
 ### Updates in pygeoapi during GSoC 2020:
@@ -58,7 +58,7 @@ Updates an existing feature item in a collection
 * **DELETE:**
 Deletes an existing feature item from a collection
 
-From users perspective:<be>
+From user perspective:<br>
 <img src="https://docs.google.com/drawings/d/e/2PACX-1vRBNYeJlLA_4BrfNAbbf0k68PgGQpUDx-wnVB9SQAN1W9OtE77B3LRTp-OCSbZqHb73qKyHmFJ0shlu/pub?w=480&amp;h=360">
 
 ### Summary of Work done
